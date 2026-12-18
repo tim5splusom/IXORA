@@ -26,6 +26,7 @@
   * [Все заказы](orders/vse-zakazy.md)
   * [Активные заказы](orders/aktivnye-zakazy.md)
   * [Выданные заказы](orders/vydannye-zakazy.md)
+  * [Оформление возвратов](orders/returns.md)
 
 * Баланс и финансы
   * [Баланс](balans.md)
