@@ -18,6 +18,7 @@
 **Можно найти нужную переписку вручную или через пункт "Переписка" в меню позиции на вкладке Возвраты.**
 <figure><img src=".gitbook/assets/меню переписка.png" alt=""><figcaption></figcaption></figure>
 
+***
 Не нашли ответ на свой вопрос?
 
 <a href="https://forms.yandex.ru/cloud/69f9cdaff47e73bc12a05ef7" class="button primary" data-icon="message">Создать обращение</a>
