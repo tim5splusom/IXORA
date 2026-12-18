@@ -1,10 +1,9 @@
 * [Пользовательская инструкция IXORA B2B](README.md)
 * [О версии сайта](o-versii-saita.md)
 * [Последние обновления](poslednie-obnovleniya.md)
-* [Дорожная карта](dorozhnaya-karta.md)
 * [Известные проблемы и ограничения](izvestnye-problemy-i-ogranicheniya.md)
-* [Частые вопросы](chastye-voprosy.md)
 * [Начало работы](nachalo-raboty.md)
+* [Переадресация со старого сайта](redirect.md)
 
 * Таблица предложений (расценка)
   * [Таблица расценки](rascenka/tablica-rascenki.md)
