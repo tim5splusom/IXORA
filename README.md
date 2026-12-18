@@ -8,7 +8,6 @@
 
 [Известные проблемы](izvestnye-problemy-i-ogranicheniya.md)
 
-[Частые вопросы](chastye-voprosy.md)
 
 
 
