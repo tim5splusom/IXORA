@@ -19,6 +19,7 @@
 
 *Также любой переход в раздел с пометкой "Раздел в разработке" отключит автоматическую переадресацию*
 <figure><img src=".gitbook/assets/pageindevelopment.png" alt=""><figcaption></figcaption></figure>
+
 ***
 
 Не нашли ответ на свой вопрос?
