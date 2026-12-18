@@ -12,7 +12,7 @@
 
 **Отследить движение запроса на возврат можно на вкладке [Возвраты](https://b2b2.ixora-auto.ru/orders/returned)**
 <figure><img src=".gitbook/assets/возвраты вкладка.png" alt=""><figcaption></figcaption></figure>
-Все переписки по возвратам и другим вопросам собраны в пункте [Сообщения](https://b2b2.ixora-auto.ru/profile/messages) личного кабинета. 
+Все переписки по возвратам и другим вопросам собраны в пункте <a href="https://b2b2.ixora-auto.ru/profile/messages">Сообщения</a> личного кабинета. 
 <figure><img src=".gitbook/assets/лк меню сообщения.png" alt=""><figcaption></figcaption></figure>
 <figure><img src=".gitbook/assets/окно сообщений.png" alt=""><figcaption></figcaption></figure>
 **Можно найти нужную переписку вручную или через пункт "Переписка" в меню позиции на вкладке Возвраты.**
